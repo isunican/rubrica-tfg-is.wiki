@@ -10,7 +10,7 @@ ponderada de las calificaciones de las subrúbricas seleccionadas.
 
 ## Ingeniería de Requisitos 
 
-### Ingeniería de Requisitos Ideal
+### Ingeniería de Requisitos Ideal 
 
 1\. Los requisitos funcionales son completos y están correctamente
 especificados como plantillas de casos de uso, historias de usuario o
@@ -27,7 +27,7 @@ alumno ha diseñado y ejecutado correctamente un proceso de captura de
 requisitos y ha derivado los requisitos funcionales de modelos de
 objetivos.
 
-### Fallos Muy Graves  {#fallos-muy-graves .unnumbered}
+### Fallos Muy Graves 
 
 -   Los requisitos no están recogidos como historias de usuario,
     plantillas de casos de uso o mecanismo alternativo utilizado por la
@@ -60,9 +60,9 @@ Fallos Graves
 -   No se ha revisado ningún catálogo de requisitos no funcionales, como
     la ISO 25010.
 
-### Fallos Leves {#fallos-leves .unnumbered}
+### Fallos Leves 
 
-#### Requisitos Funcionales {#requisitos-funcionales .unnumbered}
+#### Requisitos Funcionales 
 
 -   Falta un requisito funcional deducible. Por ejemplo, un requisito
     funcional deducible sería que, si introducimos un dato, es de
@@ -127,7 +127,7 @@ Elementos extra que pueden mejorar la calificación
     acabar materializándose en requisitos funcionales y, opcionalmente,
     no funcionales.
 
-### Niveles  {#niveles .unnumbered}
+### Niveles  
 
 Sobresaliente (9-10): 4 o menos fallos leves
 
@@ -140,7 +140,7 @@ grave
 
 ## Arquitectura y Diseño software
 
-### Condiciones Ideales {#condiciones-ideales .unnumbered}
+### Condiciones Ideales 
 
 -   El diseño del sistema, tanto a nivel arquitectónico como de dominio,
     está completa, correcta y claramente especificado, utilizando para
@@ -207,7 +207,7 @@ grave
     triviales (i.e. diferentes a las operaciones CRUD comunes) que sean
     fundamentales para la aplicación.
 
-### Fallos Muy Graves {#fallos-muy-graves-1 .unnumbered}
+### Fallos Muy Graves 
 
 -   La arquitectura no está recogida en forma de diagramas UML o
     representación similar, sino que se limita a una explicación del
@@ -225,7 +225,7 @@ grave
     presencia de un diseño sin explicaciones de las partes y decisiones
     más relevantes del mismo como la no existencia de dicho diseño.
 
-### Fallos Graves {#fallos-graves .unnumbered}
+### Fallos Graves
 
 -   Fallos graves de sintaxis UML: Confundir realización de interfaz con
     uso de interfaz (interfaz proporcionada vs interfaz requerida),
@@ -251,7 +251,7 @@ grave
 
 -   No existe un diseño de la organización gráfico.
 
-### Fallos Leves {#fallos-leves-1 .unnumbered}
+### Fallos Leves 
 
 -   Fallos leves de sintaxis UML: falta esporádica del tipo de algún
     atributo o parámetro de un método, etc.
@@ -272,7 +272,7 @@ aprobado.
 -   Se ha utilizado algún patrón arquitectónico innovador y no abordado
     en el grado.
 
-### Niveles según presencia de fallos {#niveles-según-presencia-de-fallos .unnumbered}
+### Niveles según presencia de fallos 
 
 Sobresaliente (9-10): nivel ideal con menos de 4 fallos leves
 
@@ -284,7 +284,7 @@ Suspenso (0-4): más de 3 graves
 
 ## Implementación
 
-### Ámbito {#ámbito .unnumbered}
+### Ámbito 
 
 Se entiende como implementación al conjunto de artefactos creados para
 construir una aplicación software funcional. Tipos de artefactos típicos
@@ -295,7 +295,7 @@ Los artefactos típicamente deben ser construidos en base a un diseño,
 creado y documentado durante una actividad previa. De igual manera, la
 implementación sirve como entrada para la actividad de pruebas.
 
-### Implementación Ideal {#implementación-ideal .unnumbered}
+### Implementación Ideal 
 
 -   Se proporcionan evidencias de que se ha completado la
     implementación. Idealmente esto significa acceso al código fuente de
@@ -339,9 +339,9 @@ implementación sirve como entrada para la actividad de pruebas.
     fiabilidad, esto es que puedan generar comportamientos erróneos o
     inesperados.
 
-### Aspectos concretos {#aspectos-concretos .unnumbered}
+### Aspectos concretos 
 
-#### Fallos eliminatorios {#fallos-eliminatorios .unnumbered}
+#### Fallos eliminatorios 
 
 -   No se ha proporcionado ninguna evidencia de que se ha realizado una
     implementación de la aplicación.
@@ -349,7 +349,7 @@ implementación sirve como entrada para la actividad de pruebas.
 -   Existe una completa desconexión entre la implementación y el diseño
     previamente realizado.
 
-#### Fallos graves {#fallos-graves-1 .unnumbered}
+#### Fallos graves 
 
 -   La implementación no abarca por completo el diseño, y no se
     justifica debidamente.
@@ -362,7 +362,7 @@ implementación sirve como entrada para la actividad de pruebas.
 
 -   Un algoritmo no trivial no ha sido debidamente descrito.
 
-#### Fallos leves {#fallos-leves-2 .unnumbered}
+#### Fallos leves 
 
 -   En general el código está documentado, pero existe alguna laguna.
 
@@ -372,7 +372,7 @@ implementación sirve como entrada para la actividad de pruebas.
 -   Deficiencia en el código que afecta al rendimiento, mantenibilidad o
     fiabilidad
 
-#### Puntos extra {#puntos-extra .unnumbered}
+#### Puntos extra 
 
 -   Se ha seguido algún estándar de codificación. Además, se han
     utilizado herramientas para controlar la aplicación de dicho
@@ -388,7 +388,7 @@ implementación sirve como entrada para la actividad de pruebas.
     de varias capas. Otro ejemplo sería una máquina virtual con el
     entorno ya desplegado.
 
-### Niveles según presencia de fallos {#niveles-según-presencia-de-fallos-1 .unnumbered}
+### Niveles según presencia de fallos 
 
 Sobresaliente (9-10): nivel ideal con menos de 4 fallos leves
 
@@ -400,7 +400,7 @@ Suspenso (0-4): más de 3 graves
 
 ## Pruebas
 
-### Condiciones Ideales {#condiciones-ideales-1 .unnumbered}
+### Condiciones Ideales 
 
 -   Se ha llevado a cabo un proceso de pruebas de la aplicación bien
     planificado y acorde a las características del sistema. Por bien
@@ -450,7 +450,7 @@ Suspenso (0-4): más de 3 graves
 -   Se ha controlado el porcentaje de cobertura de las pruebas
     utilizando herramientas adecuadas.
 
-### Fallos Muy Graves {#fallos-muy-graves-2 .unnumbered}
+### Fallos Muy Graves 
 
 -   No se realizan pruebas de alguno de los niveles o no se justifica
     debidamente su ausencia.
@@ -462,7 +462,7 @@ Suspenso (0-4): más de 3 graves
     eliminar un elemento de una lista, no se comprueba que la lista ha
     reducido su tamaño.
 
-### Fallos Graves {#fallos-graves-2 .unnumbered}
+### Fallos Graves 
 
 -   Falta algún caso de prueba obvio. Por ejemplo, en pruebas que
     requieran la introducción de datos, dejar algún campo sin valor.
@@ -470,7 +470,7 @@ Suspenso (0-4): más de 3 graves
 -   Ubicación errónea de las clases de prueba dentro del proyecto de
     desarrollo.
 
-### Fallos Leves {#fallos-leves-3 .unnumbered}
+### Fallos Leves
 
 -   Falta algún caso de prueba no obvio.
 
@@ -487,7 +487,7 @@ vista durante el grado (usar PHPUnit, teniendo en cuenta que sí se ha
 utilizado previamente JUnit, no se considera un framework innovador en
 este sentido).
 
-### Niveles según presencia de fallos {#niveles-según-presencia-de-fallos-2 .unnumbered}
+### Niveles según presencia de fallos 
 
 Sobresaliente (9-10): nivel ideal con menos de 4 fallos leves
 
@@ -499,7 +499,7 @@ Suspenso (0-4): más de 3 graves
 
 ## Gestión de la Calidad
 
-### Ámbito {#ámbito-1 .unnumbered}
+### Ámbito 
 
 Se entiende como Gestión de la Calidad a las actividades que se realizan
 durante el transcurso del proyecto para asegurar que el producto final
@@ -512,7 +512,7 @@ tanto, la evaluación de la Gestión de la Calidad se centrará en las
 labores que típicamente podrá realizar un alumno trabajando en
 solitario.
 
-### Gestión de la Calidad Ideal  {#gestión-de-la-calidad-ideal .unnumbered}
+### Gestión de la Calidad Ideal  
 
 -   El alumno ha establecido requisitos de calidad, utilizando por
     ejemplo el estándar ISO 25010.
@@ -524,14 +524,14 @@ solitario.
     estático de código que verifique si dicho objetivo se está
     cumpliendo.
 
-### Aspectos concretos  {#aspectos-concretos-1 .unnumbered}
+### Aspectos concretos 
 
-#### Fallos eliminatorios  {#fallos-eliminatorios-1 .unnumbered}
+#### Fallos eliminatorios  
 
 -   No se ha proporcionado ninguna evidencia de que se ha realizado
     algún tipo de gestión o control de la calidad.
 
-#### Fallos graves  {#fallos-graves-3 .unnumbered}
+#### Fallos graves  
 
 -   Se han establecido objetivos de calidad arbitrarios o no debidamente
     justificados.
@@ -539,11 +539,11 @@ solitario.
 -   No se proporciona ninguna justificación o evidencia sobre el
     cumplimiento de los criterios de calidad.
 
-#### Fallos leves  {#fallos-leves-4 .unnumbered}
+#### Fallos leves  
 
 -   Algún criterio de calidad establecido no se cumple.
 
-#### Puntos extra  {#puntos-extra-1 .unnumbered}
+#### Puntos extra  
 
 Si el TFG se ha realizado dentro de un contexto empresarial con
 actividades sobre gestión de la calidad ya establecidas, se valorará
@@ -551,7 +551,7 @@ positivamente si el alumno se ha integrado dentro de éstas. Por ejemplo,
 el alumno ha podido participar en inspecciones internas de código,
 auditorías, etc.
 
-#### Niveles según presencia de fallos  {#niveles-según-presencia-de-fallos-3 .unnumbered}
+#### Niveles según presencia de fallos 
 
 Sobresaliente (9-10): nivel ideal
 
@@ -578,7 +578,7 @@ Suspenso (0-4): más de un fallo grave
 Opcionalmente, se valorará que el alumno haya utilizado un entorno de
 integración y despliegue continuo.
 
-### Fallos Muy Graves {#fallos-muy-graves-3 .unnumbered}
+### Fallos Muy Graves 
 
 -   No se ha utilizado ningún software de control de versiones.
 
@@ -595,7 +595,7 @@ Fallo Grave
     la configuración, como las ramas, de manera desordenada y no
     sistematizada.
 
-### Fallo Leve {#fallo-leve .unnumbered}
+### Fallo Leve 
 
 -   Un elemento del sistema de control de versiones no es conforme a las
     reglas de gestión de la configuración establecidas. Por ejemplo, hay
@@ -636,7 +636,7 @@ Fallos Muy Graves
 -   No existe ningún indicio de cómo se ha particularizado la
     metodología escogida al desarrollo del producto.
 
-### Fallos Graves {#fallos-graves-4 .unnumbered}
+### Fallos Graves 
 
 -   La metodología utilizada es claramente inadecuada para el proyecto
     desarrollado.
