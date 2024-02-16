@@ -1,4 +1,4 @@
-# Rúbrica para la Evaluación de Trabajos Fin de Grado en Ingeniería Informática relativos al Desarrollo de Sistemas Software de Gestión {#rúbrica-para-la-evaluación-de-trabajos-fin-de-grado-en-ingeniería-informática-relativos-al-desarrollo-de-sistemas-software-de-gestión .unnumbered}
+# Rúbrica para la Evaluación de Trabajos Fin de Grado en Ingeniería Informática relativos al Desarrollo de Sistemas Software de Gestión 
 
 Esta rúbrica descompone el proceso de desarrollo software en diferentes
 etapas, para cada una de las cuales existe una rúbrica independiente.
@@ -10,7 +10,7 @@ ponderada de las calificaciones de las subrúbricas seleccionadas.
 
 ## Ingeniería de Requisitos 
 
-### Ingeniería de Requisitos Ideal {#ingeniería-de-requisitos-ideal .unnumbered}
+### Ingeniería de Requisitos Ideal
 
 1\. Los requisitos funcionales son completos y están correctamente
 especificados como plantillas de casos de uso, historias de usuario o
