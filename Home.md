@@ -1,4 +1,4 @@
-# Rúbrica para la Evaluación de Trabajos Fin de Grado en Ingeniería Informática relativos al Desarrollo de Sistemas Software de Gestión 
+Rúbrica para la Evaluación de Trabajos Fin de Grado en Ingeniería Informática relativos al Desarrollo de Sistemas Software de Gestión 
 
 Esta rúbrica descompone el proceso de desarrollo software en diferentes
 etapas, para cada una de las cuales existe una rúbrica independiente.
