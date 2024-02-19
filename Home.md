@@ -1,4 +1,5 @@
-Rúbrica para la Evaluación de Trabajos Fin de Grado en Ingeniería Informática relativos al Desarrollo de Sistemas Software de Gestión 
+Rúbrica para la Evaluación de Trabajos Fin de Grado en Ingeniería Informática 
+relativos al Desarrollo de Sistemas Software de Gestión. 
 
 Esta rúbrica descompone el proceso de desarrollo software en diferentes
 etapas, para cada una de las cuales existe una rúbrica independiente.
@@ -12,13 +13,13 @@ ponderada de las calificaciones de las subrúbricas seleccionadas.
 
 ## Condiciones Ideales 
 
-1\. Los requisitos funcionales son completos y están correctamente
+-  Los requisitos funcionales son completos y están correctamente
 especificados como plantillas de casos de uso, historias de usuario o
 una técnica propia y adecuada utilizada en la empresa donde se haya
 desarrollado el Trabajo Fin de Grado, para el caso de Trabajos Fin de
 Grado desarrollados en empresas.
 
-2\. Para los requisitos no funcionales, se ha analizado la ISO 25010 y
+-  Para los requisitos no funcionales, se ha analizado la ISO 25010 y
 se han especificado de manera correcta y adecuada aquellos que sean de
 especial interés para la aplicación en desarrollo.
 
@@ -263,7 +264,7 @@ grave
 -   El diseño de base de datos presenta carencias leves en base a las
     buenas prácticas del paradigma de almacenamiento de datos utilizado.
 
-Elementos extra que pueden mejorar la calificación
+## Puntos Extra
 
 NOTA: Estos elementos pueden servir para mejora la calificación siempre
 y cuando se alcancen los requisitos mínimos para alcanzar el nivel de
@@ -337,7 +338,7 @@ implementación sirve como entrada para la actividad de pruebas.
     fiabilidad, esto es que puedan generar comportamientos erróneos o
     inesperados.
 
-## Fallos muy graves 
+## Fallos Muy Graves 
 
 -   No se ha proporcionado ninguna evidencia de que se ha realizado una
     implementación de la aplicación.
@@ -345,7 +346,7 @@ implementación sirve como entrada para la actividad de pruebas.
 -   Existe una completa desconexión entre la implementación y el diseño
     previamente realizado.
 
-## Fallos graves 
+## Fallos Graves 
 
 -   La implementación no abarca por completo el diseño, y no se
     justifica debidamente.
@@ -358,7 +359,7 @@ implementación sirve como entrada para la actividad de pruebas.
 
 -   Un algoritmo no trivial no ha sido debidamente descrito.
 
-## Fallos leves 
+## Fallos Leves 
 
 -   En general el código está documentado, pero existe alguna laguna.
 
@@ -368,7 +369,7 @@ implementación sirve como entrada para la actividad de pruebas.
 -   Deficiencia en el código que afecta al rendimiento, mantenibilidad o
     fiabilidad
 
-## Puntos extra 
+## Puntos Extra 
 
 -   Se ha seguido algún estándar de codificación. Además, se han
     utilizado herramientas para controlar la aplicación de dicho
@@ -518,12 +519,12 @@ solitario.
     estático de código que verifique si dicho objetivo se está
     cumpliendo.
 
-## Fallos muy graves  
+## Fallos Muy Graves  
 
 -   No se ha proporcionado ninguna evidencia de que se ha realizado
     algún tipo de gestión o control de la calidad.
 
-## Fallos graves  
+## Fallos Graves  
 
 -   Se han establecido objetivos de calidad arbitrarios o no debidamente
     justificados.
@@ -531,11 +532,11 @@ solitario.
 -   No se proporciona ninguna justificación o evidencia sobre el
     cumplimiento de los criterios de calidad.
 
-## Fallos leves  
+## Fallos Leves  
 
 -   Algún criterio de calidad establecido no se cumple.
 
-## Puntos extra  
+## Puntos Extra  
 
 Si el TFG se ha realizado dentro de un contexto empresarial con
 actividades sobre gestión de la calidad ya establecidas, se valorará
