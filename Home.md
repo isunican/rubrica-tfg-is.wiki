@@ -337,7 +337,7 @@ implementación sirve como entrada para la actividad de pruebas.
     fiabilidad, esto es que puedan generar comportamientos erróneos o
     inesperados.
 
-## Fallos eliminatorios 
+## Fallos muy graves 
 
 -   No se ha proporcionado ninguna evidencia de que se ha realizado una
     implementación de la aplicación.
@@ -518,7 +518,7 @@ solitario.
     estático de código que verifique si dicho objetivo se está
     cumpliendo.
 
-## Fallos eliminatorios  
+## Fallos muy graves  
 
 -   No se ha proporcionado ninguna evidencia de que se ha realizado
     algún tipo de gestión o control de la calidad.
