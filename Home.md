@@ -8,9 +8,9 @@ proyecto, se deberá escoger las rúbricas de las etapas que se apliquen a
 dicho proyecto, calculándose la calificación final como la media
 ponderada de las calificaciones de las subrúbricas seleccionadas.
 
-## Ingeniería de Requisitos 
+# Ingeniería de Requisitos 
 
-### Ingeniería de Requisitos Ideal 
+## Ingeniería de Requisitos Ideal 
 
 1\. Los requisitos funcionales son completos y están correctamente
 especificados como plantillas de casos de uso, historias de usuario o
@@ -27,7 +27,7 @@ alumno ha diseñado y ejecutado correctamente un proceso de captura de
 requisitos y ha derivado los requisitos funcionales de modelos de
 objetivos.
 
-### Fallos Muy Graves 
+## Fallos Muy Graves 
 
 -   Los requisitos no están recogidos como historias de usuario,
     plantillas de casos de uso o mecanismo alternativo utilizado por la
@@ -60,9 +60,9 @@ Fallos Graves
 -   No se ha revisado ningún catálogo de requisitos no funcionales, como
     la ISO 25010.
 
-### Fallos Leves 
+## Fallos Leves 
 
-#### Requisitos Funcionales 
+*Requisitos Funcionales* 
 
 -   Falta un requisito funcional deducible. Por ejemplo, un requisito
     funcional deducible sería que, si introducimos un dato, es de
@@ -127,7 +127,7 @@ Elementos extra que pueden mejorar la calificación
     acabar materializándose en requisitos funcionales y, opcionalmente,
     no funcionales.
 
-### Niveles  
+## Niveles  
 
 Sobresaliente (9-10): 4 o menos fallos leves
 
