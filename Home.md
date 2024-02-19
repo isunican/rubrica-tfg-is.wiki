@@ -10,7 +10,7 @@ ponderada de las calificaciones de las subrúbricas seleccionadas.
 
 # Ingeniería de Requisitos 
 
-## Ingeniería de Requisitos Ideal 
+## Condiciones Ideales 
 
 1\. Los requisitos funcionales son completos y están correctamente
 especificados como plantillas de casos de uso, historias de usuario o
@@ -39,7 +39,7 @@ objetivos.
 -   No existen evidencias suficientes que permitan constatar el punto
     anterior.
 
-Fallos Graves
+## Fallos Graves
 
 *Requisitos Funcionales*
 
@@ -272,7 +272,7 @@ aprobado.
 -   Se ha utilizado algún patrón arquitectónico innovador y no abordado
     en el grado.
 
-## Niveles según presencia de fallos 
+## Niveles
 
 Sobresaliente (9-10): nivel ideal con menos de 4 fallos leves
 
@@ -284,8 +284,6 @@ Suspenso (0-4): más de 3 graves
 
 # Implementación
 
-## Ámbito 
-
 Se entiende como implementación al conjunto de artefactos creados para
 construir una aplicación software funcional. Tipos de artefactos típicos
 incluyen, pero no están limitados a, código fuente, documentación y
@@ -295,7 +293,7 @@ Los artefactos típicamente deben ser construidos en base a un diseño,
 creado y documentado durante una actividad previa. De igual manera, la
 implementación sirve como entrada para la actividad de pruebas.
 
-## Implementación Ideal 
+## Condiciones Ideales 
 
 -   Se proporcionan evidencias de que se ha completado la
     implementación. Idealmente esto significa acceso al código fuente de
@@ -339,9 +337,7 @@ implementación sirve como entrada para la actividad de pruebas.
     fiabilidad, esto es que puedan generar comportamientos erróneos o
     inesperados.
 
-## Aspectos concretos 
-
-### Fallos eliminatorios 
+## Fallos eliminatorios 
 
 -   No se ha proporcionado ninguna evidencia de que se ha realizado una
     implementación de la aplicación.
@@ -349,7 +345,7 @@ implementación sirve como entrada para la actividad de pruebas.
 -   Existe una completa desconexión entre la implementación y el diseño
     previamente realizado.
 
-### Fallos graves 
+## Fallos graves 
 
 -   La implementación no abarca por completo el diseño, y no se
     justifica debidamente.
@@ -362,7 +358,7 @@ implementación sirve como entrada para la actividad de pruebas.
 
 -   Un algoritmo no trivial no ha sido debidamente descrito.
 
-### Fallos leves 
+## Fallos leves 
 
 -   En general el código está documentado, pero existe alguna laguna.
 
@@ -372,7 +368,7 @@ implementación sirve como entrada para la actividad de pruebas.
 -   Deficiencia en el código que afecta al rendimiento, mantenibilidad o
     fiabilidad
 
-### Puntos extra 
+## Puntos extra 
 
 -   Se ha seguido algún estándar de codificación. Además, se han
     utilizado herramientas para controlar la aplicación de dicho
@@ -388,7 +384,7 @@ implementación sirve como entrada para la actividad de pruebas.
     de varias capas. Otro ejemplo sería una máquina virtual con el
     entorno ya desplegado.
 
-## Niveles según presencia de fallos 
+## Niveles
 
 Sobresaliente (9-10): nivel ideal con menos de 4 fallos leves
 
@@ -487,7 +483,7 @@ vista durante el grado (usar PHPUnit, teniendo en cuenta que sí se ha
 utilizado previamente JUnit, no se considera un framework innovador en
 este sentido).
 
-## Niveles según presencia de fallos 
+## Niveles 
 
 Sobresaliente (9-10): nivel ideal con menos de 4 fallos leves
 
@@ -498,8 +494,6 @@ Aprobado (5-6): más de 4 fallos leves, más de 2 graves
 Suspenso (0-4): más de 3 graves
 
 # Gestión de la Calidad
-
-## Ámbito 
 
 Se entiende como Gestión de la Calidad a las actividades que se realizan
 durante el transcurso del proyecto para asegurar que el producto final
@@ -512,7 +506,7 @@ tanto, la evaluación de la Gestión de la Calidad se centrará en las
 labores que típicamente podrá realizar un alumno trabajando en
 solitario.
 
-## Gestión de la Calidad Ideal  
+## Condiciones Ideales  
 
 -   El alumno ha establecido requisitos de calidad, utilizando por
     ejemplo el estándar ISO 25010.
@@ -524,14 +518,12 @@ solitario.
     estático de código que verifique si dicho objetivo se está
     cumpliendo.
 
-## Aspectos concretos 
-
-### Fallos eliminatorios  
+## Fallos eliminatorios  
 
 -   No se ha proporcionado ninguna evidencia de que se ha realizado
     algún tipo de gestión o control de la calidad.
 
-### Fallos graves  
+## Fallos graves  
 
 -   Se han establecido objetivos de calidad arbitrarios o no debidamente
     justificados.
@@ -539,11 +531,11 @@ solitario.
 -   No se proporciona ninguna justificación o evidencia sobre el
     cumplimiento de los criterios de calidad.
 
-### Fallos leves  
+## Fallos leves  
 
 -   Algún criterio de calidad establecido no se cumple.
 
-### Puntos extra  
+## Puntos extra  
 
 Si el TFG se ha realizado dentro de un contexto empresarial con
 actividades sobre gestión de la calidad ya establecidas, se valorará
@@ -551,7 +543,7 @@ positivamente si el alumno se ha integrado dentro de éstas. Por ejemplo,
 el alumno ha podido participar en inspecciones internas de código,
 auditorías, etc.
 
-### Niveles según presencia de fallos 
+## Niveles 
 
 Sobresaliente (9-10): nivel ideal
 
@@ -561,7 +553,9 @@ Aprobado (5-6): como mucho 1 fallo grave
 
 Suspenso (0-4): más de un fallo grave
 
-# Gestión de la Configuración Ideal
+# Gestión de la Configuración
+
+## Condiciones Ideales
 
 1.  El alumno ha utilizado correctamente un software de control de
     versiones.
@@ -588,21 +582,23 @@ integración y despliegue continuo.
 -   El alumno no proporciona ninguna evidencia que permita evaluar los
     elementos pertinentes.
 
-Fallo Grave
+## Fallos Graves
 
 -   El alumno no ha seguido ninguna regla de gestión de la
     configuración, creándose las versiones y los elementos de gestión de
     la configuración, como las ramas, de manera desordenada y no
     sistematizada.
 
-## Fallo Leve 
+## Fallos Leves 
 
 -   Un elemento del sistema de control de versiones no es conforme a las
     reglas de gestión de la configuración establecidas. Por ejemplo, hay
     una rama mal nombrada, o una determinada historia de usuario carece
     de una rama asociada.
 
-# Metodología de Desarrollo Ideal
+# Metodología de Desarrollo
+
+## Condiciones Ideales
 
 1.  El alumno ha seguido una metodología software adecuada al tipo de
     proyecto que estaba desarrollando.
@@ -625,7 +621,7 @@ Fallo Grave
 5.  El alumno proporciona evidencias suficientes que permitan evaluar el
     seguimiento de la metodología.
 
-Fallos Muy Graves
+## Fallos Muy Graves
 
 -   El alumno no proporciona ninguna evidencia que permita evaluar este
     apartado.
